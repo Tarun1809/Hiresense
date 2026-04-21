@@ -1,0 +1,120 @@
+
+<web-app>
+	<display-name>hiresenseapp</display-name>
+	<welcome-file-list>
+		<welcome-file>index.html</welcome-file>
+		<welcome-file>index.jsp</welcome-file>
+		<welcome-file>index.htm</welcome-file>
+		<welcome-file>default.html</welcome-file>
+		<welcome-file>default.jsp</welcome-file>
+		<welcome-file>default.htm</welcome-file>
+	</welcome-file-list>
+	<listener>
+		<listener-class>hiresenseapp.dbutils.AppInitializer</listener-class>
+	</listener>
+	<context-param>
+		<param-name>dbUrl</param-name>
+		<param-value>jdbc:mysql://localhost:3306/hiresense_db</param-value>
+	</context-param>
+	<context-param>
+		<param-name>username</param-name>
+		<param-value>root</param-value>
+	</context-param>
+	<context-param>
+		<param-name>password</param-name>
+		<param-value>abcd</param-value>
+	</context-param>
+	<context-param>
+		<param-name>appname</param-name>
+		<param-value>HireSense</param-value>
+	</context-param>
+	<servlet>
+	<servlet-name>SendRegisterOTPServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.SendRegisterOTPServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>SendRegisterOTPServlet</servlet-name>
+	<url-pattern>/SendRegisterOTPServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>VerifyRegisterOTPServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.VerifyRegisterOTPServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>VerifyRegisterOTPServlet</servlet-name>
+	<url-pattern>/VerifyRegisterOTPServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>LoginServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.LoginServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>LoginServlet</servlet-name>
+	<url-pattern>/LoginServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>EmployerDashboardServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.EmployerDashboardServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>EmployerDashboardServlet</servlet-name>
+	<url-pattern>/EmployerDashboardServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>ViewApplicantsServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.ViewApplicantsServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>ViewApplicantsServlet</servlet-name>
+	<url-pattern>/ViewApplicantsServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>ToggleJobStatusServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.ToggleJobStatusServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>ToggleJobStatusServlet</servlet-name>
+	<url-pattern>/ToggleJobStatusServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>UserDashboardServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.UserDashboardServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>UserDashboardServlet</servlet-name>
+	<url-pattern>/UserDashboardServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>UploadResumeServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.UploadResumeServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>UploadResumeServlet</servlet-name>
+	<url-pattern>/UploadResumeServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>ApplyJobServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.ApplyJobServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>ApplyJobServlet</servlet-name>
+	<url-pattern>/ApplyJobServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>DownloadResumeServlet</servlet-name>
+	<servlet-class>hiresenseapp.controller.DownloadResumeServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>DownloadResumeServlet</servlet-name>
+	<url-pattern>/DownloadResumeServlet</url-pattern>
+	</servlet-mapping>
+</web-app>
